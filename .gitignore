@@ -1,0 +1,21 @@
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups and temp files
+*.bak*
+*.tmp
+_tmp/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor configs
+.vscode/
+.idea/
+
+# Local push scripts (keep repo pure engineering docs)
+一键推送到GitHub.bat
+*.bat
